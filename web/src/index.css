@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-primary: #1d4ed8;
+  --color-primary-dark: #1e40af;
+  --color-primary-light: #3b82f6;
+  --color-surface: #eff6ff;
+  --font-sans: system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* Mobile browsers resolve plain 100% against the *largest* viewport, so with
+   the URL bar shown the bottom of the app (input bar, bottom nav) sits below
+   the visible area. dvh tracks the actually-visible viewport. */
+@supports (height: 100dvh) {
+  html,
+  body,
+  #root {
+    height: 100dvh;
+  }
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+/* Leaflet paints its own panes above app chrome by default; keep it below the
+   bottom nav, the search sheet and any modal. */
+.leaflet-container {
+  z-index: 0;
+  font: inherit;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 400;
+}
+
+/* Bottom sheet entrance (PlaceDetailSheet): a short slide-up, no library. */
+@keyframes sheet-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}

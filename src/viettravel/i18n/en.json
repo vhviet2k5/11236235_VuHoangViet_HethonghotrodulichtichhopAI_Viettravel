@@ -1,0 +1,33 @@
+{
+  "app.title": "VietTravel Agent",
+  "app.welcome": "Welcome to VietTravel! Tell me where you want to go in Vietnam and I'll research, check weather & crowds, and build you a travel plan. Type /help for commands.",
+  "app.help": "Commands: /plans, /plan <id>, /sessions, /lang <en|vi>, /help, /exit",
+  "app.bye": "Safe travels! Goodbye.",
+  "app.you": "You",
+
+  "auth.not_logged_in": "You are not logged in. Run /login first.",
+  "auth.login.prompt_email": "Email: ",
+  "auth.login.prompt_password": "Password: ",
+  "auth.login.success": "Logged in as {email}",
+  "auth.login.failed": "Login failed: {reason}",
+  "auth.logout.done": "Logged out.",
+  "auth.me": "Signed in as {email} (user id: {uid})",
+
+  "plans.empty": "No saved plans yet. Chat with the agent to create one!",
+  "plans.header": "Saved plans",
+  "plans.show.title": "Plan {plan_id}",
+
+  "guardrail.off_topic": "Sorry, I can only help with Vietnam travel planning — destinations, itineraries, weather, routes, and related questions.",
+  "guardrail.harmful": "I can't help with that request.",
+
+  "status.thinking": "Thinking...",
+  "status.checking_weather": "Checking weather for {location}...",
+  "status.crawling_news": "Scanning news & events for {location}...",
+  "status.searching_pois": "Finding check-in spots in {location}...",
+  "status.building_plan": "Building your travel plan...",
+
+  "ask.choose_option": "Choose an option (number) or type your own answer:",
+
+  "err.tool_failed": "A tool failed: {tool}. Reason: {reason}",
+  "err.llm_unavailable": "Could not reach the AI service. Check OPENAI_* settings in .env."
+}

@@ -1,0 +1,945 @@
+{
+  "schema": 1,
+  "note": "Vietnam's 34 provincial-level units in force since the 2025-07-01 reorganisation (Dong Nai was raised to municipality status on 2026-04-30). `aliases` deliberately keeps every pre-merger province name and the destinations people actually search for, so lookups keep working. lat/lon/bbox marked geo_source='seed' are hand estimates; run `build_places_dataset.py --bootstrap-seed` to replace them with Nominatim values.",
+  "provinces": [
+    {
+      "id": "ha-noi",
+      "name": "Hà Nội",
+      "name_en": "Hanoi",
+      "type": "municipality",
+      "region": "north",
+      "aliases": [
+        "Ha Noi",
+        "Hanoi",
+        "Thủ đô",
+        "Hoàn Kiếm",
+        "Ba Vì",
+        "Hồ Tây"
+      ],
+      "lat": 21.0283334,
+      "lon": 105.854041,
+      "bbox": [
+        105.288961,
+        20.564515,
+        106.020041,
+        21.385418
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903516
+    },
+    {
+      "id": "hai-phong",
+      "name": "Hải Phòng",
+      "name_en": "Hai Phong",
+      "type": "municipality",
+      "region": "north",
+      "aliases": [
+        "Hai Phong",
+        "Haiphong",
+        "Hải Dương",
+        "Hai Duong",
+        "Cát Bà",
+        "Cat Ba",
+        "Đồ Sơn",
+        "Do Son"
+      ],
+      "lat": 20.8830967,
+      "lon": 106.6790381,
+      "bbox": [
+        106.124227,
+        19.917757,
+        107.951858,
+        21.236993
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1902682
+    },
+    {
+      "id": "quang-ninh",
+      "name": "Quảng Ninh",
+      "name_en": "Quang Ninh",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Quang Ninh",
+        "Hạ Long",
+        "Ha Long",
+        "Halong",
+        "Vịnh Hạ Long",
+        "Bãi Cháy",
+        "Móng Cái",
+        "Cô Tô",
+        "Yên Tử",
+        "Uông Bí"
+      ],
+      "lat": 20.9562629,
+      "lon": 107.0763212,
+      "bbox": [
+        106.439154,
+        20.464566,
+        108.208611,
+        21.663531
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1902947
+    },
+    {
+      "id": "cao-bang",
+      "name": "Cao Bằng",
+      "name_en": "Cao Bang",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Cao Bang",
+        "Bản Giốc",
+        "Ban Gioc",
+        "Thác Bản Giốc",
+        "Pác Bó"
+      ],
+      "lat": 22.7426936,
+      "lon": 106.1060926,
+      "bbox": [
+        105.266713,
+        22.356923,
+        106.837646,
+        23.118795
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1844412
+    },
+    {
+      "id": "lang-son",
+      "name": "Lạng Sơn",
+      "name_en": "Lang Son",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Lang Son",
+        "Mẫu Sơn",
+        "Đồng Đăng",
+        "Hữu Nghị"
+      ],
+      "lat": 21.8487579,
+      "lon": 106.6140692,
+      "bbox": [
+        106.09538,
+        21.32515,
+        107.364095,
+        22.461457
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 5522596
+    },
+    {
+      "id": "tuyen-quang",
+      "name": "Tuyên Quang",
+      "name_en": "Tuyen Quang",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Tuyen Quang",
+        "Hà Giang",
+        "Ha Giang",
+        "Đồng Văn",
+        "Dong Van",
+        "Mèo Vạc",
+        "Meo Vac",
+        "Lũng Cú",
+        "Mã Pí Lèng",
+        "Cao nguyên đá"
+      ],
+      "lat": 22.3382057,
+      "lon": 105.0715846,
+      "bbox": [
+        104.334342,
+        21.497589,
+        105.598308,
+        23.392692
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903418
+    },
+    {
+      "id": "lao-cai",
+      "name": "Lào Cai",
+      "name_en": "Lao Cai",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Lao Cai",
+        "Yên Bái",
+        "Yen Bai",
+        "Sa Pa",
+        "Sapa",
+        "Fansipan",
+        "Mù Cang Chải",
+        "Mu Cang Chai",
+        "Bắc Hà",
+        "Y Tý"
+      ],
+      "lat": 22.3069302,
+      "lon": 104.1829592,
+      "bbox": [
+        103.529434,
+        21.32592,
+        105.100381,
+        22.844915
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903400
+    },
+    {
+      "id": "thai-nguyen",
+      "name": "Thái Nguyên",
+      "name_en": "Thai Nguyen",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Thai Nguyen",
+        "Bắc Kạn",
+        "Bac Kan",
+        "Hồ Ba Bể",
+        "Ba Be",
+        "Hồ Núi Cốc"
+      ],
+      "lat": 21.9610968,
+      "lon": 105.8440789,
+      "bbox": [
+        105.431119,
+        21.326483,
+        106.246998,
+        22.741376
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1902967
+    },
+    {
+      "id": "dien-bien",
+      "name": "Điện Biên",
+      "name_en": "Dien Bien",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Dien Bien",
+        "Điện Biên Phủ",
+        "Dien Bien Phu",
+        "Mường Thanh",
+        "A Pa Chải"
+      ],
+      "lat": 21.6546566,
+      "lon": 103.2168632,
+      "bbox": [
+        102.143864,
+        20.892692,
+        103.598795,
+        22.547925
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903340
+    },
+    {
+      "id": "lai-chau",
+      "name": "Lai Châu",
+      "name_en": "Lai Chau",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Lai Chau",
+        "Sìn Hồ",
+        "Pu Ta Leng",
+        "Ô Quy Hồ"
+      ],
+      "lat": 22.2921668,
+      "lon": 103.1798662,
+      "bbox": [
+        102.32053,
+        21.686079,
+        103.985835,
+        22.813929
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903322
+    },
+    {
+      "id": "son-la",
+      "name": "Sơn La",
+      "name_en": "Son La",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Son La",
+        "Mộc Châu",
+        "Moc Chau",
+        "Tà Xùa",
+        "Ta Xua"
+      ],
+      "lat": 21.2276769,
+      "lon": 104.1575944,
+      "bbox": [
+        103.212256,
+        20.573004,
+        105.025307,
+        22.030704
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1903291
+    },
+    {
+      "id": "phu-tho",
+      "name": "Phú Thọ",
+      "name_en": "Phu Tho",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Phu Tho",
+        "Vĩnh Phúc",
+        "Vinh Phuc",
+        "Hòa Bình",
+        "Hoa Binh",
+        "Tam Đảo",
+        "Tam Dao",
+        "Mai Châu",
+        "Mai Chau",
+        "Đền Hùng",
+        "Việt Trì"
+      ],
+      "lat": 21.3007538,
+      "lon": 105.1349604,
+      "bbox": [
+        104.814289,
+        20.305359,
+        105.857148,
+        21.719645
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1902930
+    },
+    {
+      "id": "bac-ninh",
+      "name": "Bắc Ninh",
+      "name_en": "Bac Ninh",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Bac Ninh",
+        "Bắc Giang",
+        "Bac Giang",
+        "Chùa Dâu",
+        "Đền Đô",
+        "Tây Yên Tử"
+      ],
+      "lat": 21.1781377,
+      "lon": 106.0709868,
+      "bbox": [
+        105.880575,
+        20.969332,
+        107.033577,
+        21.626273
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1902690
+    },
+    {
+      "id": "hung-yen",
+      "name": "Hưng Yên",
+      "name_en": "Hung Yen",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Hung Yen",
+        "Thái Bình",
+        "Thai Binh",
+        "Phố Hiến",
+        "Chùa Keo"
+      ],
+      "lat": 20.6065846,
+      "lon": 106.2843471,
+      "bbox": [
+        105.895325,
+        20.077155,
+        107.119285,
+        21.00699
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1901032
+    },
+    {
+      "id": "ninh-binh",
+      "name": "Ninh Bình",
+      "name_en": "Ninh Binh",
+      "type": "province",
+      "region": "north",
+      "aliases": [
+        "Ninh Binh",
+        "Hà Nam",
+        "Ha Nam",
+        "Nam Định",
+        "Nam Dinh",
+        "Tràng An",
+        "Trang An",
+        "Tam Cốc",
+        "Tam Coc",
+        "Bái Đính",
+        "Bai Dinh",
+        "Hoa Lư",
+        "Cúc Phương"
+      ],
+      "lat": 20.2867258,
+      "lon": 106.1000359,
+      "bbox": [
+        105.541696,
+        19.411075,
+        106.952378,
+        20.704382
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1900963
+    },
+    {
+      "id": "thanh-hoa",
+      "name": "Thanh Hóa",
+      "name_en": "Thanh Hoa",
+      "type": "province",
+      "region": "central",
+      "subregion": "north_central",
+      "aliases": [
+        "Thanh Hoa",
+        "Sầm Sơn",
+        "Sam Son",
+        "Pù Luông",
+        "Pu Luong",
+        "Thành nhà Hồ"
+      ],
+      "lat": 19.9781573,
+      "lon": 105.4816107,
+      "bbox": [
+        104.375953,
+        19.187467,
+        106.269077,
+        20.669988
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1898590
+    },
+    {
+      "id": "nghe-an",
+      "name": "Nghệ An",
+      "name_en": "Nghe An",
+      "type": "province",
+      "region": "central",
+      "subregion": "north_central",
+      "aliases": [
+        "Nghe An",
+        "Vinh",
+        "Cửa Lò",
+        "Cua Lo",
+        "Kim Liên",
+        "Pù Mát"
+      ],
+      "lat": 19.1976001,
+      "lon": 105.060676,
+      "bbox": [
+        103.874555,
+        18.552117,
+        106.264507,
+        20.00235
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1898509
+    },
+    {
+      "id": "ha-tinh",
+      "name": "Hà Tĩnh",
+      "name_en": "Ha Tinh",
+      "type": "province",
+      "region": "central",
+      "subregion": "north_central",
+      "aliases": [
+        "Ha Tinh",
+        "Thiên Cầm",
+        "Đèo Ngang",
+        "Ngã ba Đồng Lộc"
+      ],
+      "lat": 18.3504832,
+      "lon": 105.7623047,
+      "bbox": [
+        105.103468,
+        17.909602,
+        106.753701,
+        18.767
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1898458
+    },
+    {
+      "id": "quang-tri",
+      "name": "Quảng Trị",
+      "name_en": "Quang Tri",
+      "type": "province",
+      "region": "central",
+      "subregion": "north_central",
+      "aliases": [
+        "Quang Tri",
+        "Quảng Bình",
+        "Quang Binh",
+        "Đồng Hới",
+        "Dong Hoi",
+        "Phong Nha",
+        "Kẻ Bàng",
+        "Sơn Đoòng",
+        "Son Doong",
+        "Đông Hà",
+        "Cồn Cỏ",
+        "Vĩnh Mốc"
+      ],
+      "lat": 17.2166964,
+      "lon": 106.9548246,
+      "bbox": [
+        105.607675,
+        16.302194,
+        107.691968,
+        18.131583
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1895630
+    },
+    {
+      "id": "hue",
+      "name": "Huế",
+      "name_en": "Hue",
+      "type": "municipality",
+      "region": "central",
+      "aliases": [
+        "Hue",
+        "Thừa Thiên Huế",
+        "Thua Thien Hue",
+        "Kinh thành Huế",
+        "Lăng Cô",
+        "Bạch Mã",
+        "Đại Nội"
+      ],
+      "lat": 16.4639321,
+      "lon": 107.5863388,
+      "bbox": [
+        107.034344,
+        15.994931,
+        108.480583,
+        17.110914
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1891483
+    },
+    {
+      "id": "da-nang",
+      "name": "Đà Nẵng",
+      "name_en": "Da Nang",
+      "type": "municipality",
+      "region": "central",
+      "aliases": [
+        "Da Nang",
+        "Danang",
+        "Quảng Nam",
+        "Quang Nam",
+        "Hội An",
+        "Hoi An",
+        "Mỹ Sơn",
+        "My Son",
+        "Bà Nà",
+        "Ba Na Hills",
+        "Ngũ Hành Sơn",
+        "Cù Lao Chàm",
+        "Sơn Trà"
+      ],
+      "lat": 16.068501,
+      "lon": 108.2240242,
+      "bbox": [
+        107.210916,
+        14.951353,
+        109.023557,
+        16.334009
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1891418
+    },
+    {
+      "id": "quang-ngai",
+      "name": "Quảng Ngãi",
+      "name_en": "Quang Ngai",
+      "type": "province",
+      "region": "central",
+      "aliases": [
+        "Quang Ngai",
+        "Kon Tum",
+        "Lý Sơn",
+        "Ly Son",
+        "Măng Đen",
+        "Mang Den",
+        "Sa Huỳnh"
+      ],
+      "lat": 14.9953739,
+      "lon": 108.691729,
+      "bbox": [
+        107.335381,
+        13.921679,
+        109.463235,
+        15.797288
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1890793
+    },
+    {
+      "id": "gia-lai",
+      "name": "Gia Lai",
+      "name_en": "Gia Lai",
+      "type": "province",
+      "region": "central",
+      "subregion": "highlands",
+      "aliases": [
+        "Gia Lai",
+        "Bình Định",
+        "Binh Dinh",
+        "Quy Nhơn",
+        "Quy Nhon",
+        "Pleiku",
+        "Biển Hồ",
+        "Kỳ Co",
+        "Eo Gió",
+        "Ghềnh Ráng"
+      ],
+      "lat": 14.0201373,
+      "lon": 108.6354524,
+      "bbox": [
+        107.450822,
+        12.996166,
+        109.584921,
+        14.703202
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1884018
+    },
+    {
+      "id": "dak-lak",
+      "name": "Đắk Lắk",
+      "name_en": "Dak Lak",
+      "type": "province",
+      "region": "central",
+      "subregion": "highlands",
+      "aliases": [
+        "Dak Lak",
+        "Daklak",
+        "Phú Yên",
+        "Phu Yen",
+        "Buôn Ma Thuột",
+        "Buon Ma Thuot",
+        "Tuy Hòa",
+        "Gành Đá Đĩa",
+        "Hồ Lắk",
+        "Bản Đôn"
+      ],
+      "lat": 12.8741856,
+      "lon": 108.7979302,
+      "bbox": [
+        107.48422,
+        12.160529,
+        109.666548,
+        13.695333
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1884034
+    },
+    {
+      "id": "khanh-hoa",
+      "name": "Khánh Hòa",
+      "name_en": "Khanh Hoa",
+      "type": "province",
+      "region": "central",
+      "aliases": [
+        "Khanh Hoa",
+        "Nha Trang",
+        "Ninh Thuận",
+        "Ninh Thuan",
+        "Phan Rang",
+        "Cam Ranh",
+        "Vinpearl",
+        "Hòn Mun",
+        "Ninh Chữ",
+        "Vịnh Vĩnh Hy"
+      ],
+      "lat": 12.2980751,
+      "lon": 108.9950386,
+      "bbox": [
+        108.551474,
+        9.798075,
+        111.495039,
+        12.868524
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1887959
+    },
+    {
+      "id": "lam-dong",
+      "name": "Lâm Đồng",
+      "name_en": "Lam Dong",
+      "type": "province",
+      "region": "central",
+      "subregion": "highlands",
+      "aliases": [
+        "Lam Dong",
+        "Đà Lạt",
+        "Da Lat",
+        "Dalat",
+        "Bình Thuận",
+        "Binh Thuan",
+        "Phan Thiết",
+        "Phan Thiet",
+        "Mũi Né",
+        "Mui Ne",
+        "Đắk Nông",
+        "Dak Nong",
+        "Bảo Lộc",
+        "Langbiang",
+        "Tà Đùng"
+      ],
+      "lat": 11.6614957,
+      "lon": 108.1335279,
+      "bbox": [
+        107.206129,
+        9.378023,
+        109.401926,
+        12.812519
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1885367
+    },
+    {
+      "id": "ho-chi-minh",
+      "name": "Thành phố Hồ Chí Minh",
+      "name_en": "Ho Chi Minh City",
+      "type": "municipality",
+      "region": "south",
+      "aliases": [
+        "Ho Chi Minh",
+        "TP HCM",
+        "TPHCM",
+        "Sài Gòn",
+        "Sai Gon",
+        "Saigon",
+        "Bình Dương",
+        "Binh Duong",
+        "Bà Rịa - Vũng Tàu",
+        "Ba Ria Vung Tau",
+        "Vũng Tàu",
+        "Vung Tau",
+        "Côn Đảo",
+        "Con Dao",
+        "Thủ Đức",
+        "Bến Thành",
+        "Củ Chi"
+      ],
+      "lat": 10.7737261,
+      "lon": 106.7166008,
+      "bbox": [
+        105.976939,
+        8.345688,
+        108.431121,
+        11.501589
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1973756
+    },
+    {
+      "id": "dong-nai",
+      "name": "Đồng Nai",
+      "name_en": "Dong Nai",
+      "type": "municipality",
+      "region": "south",
+      "aliases": [
+        "Dong Nai",
+        "Biên Hòa",
+        "Bien Hoa",
+        "Bình Phước",
+        "Binh Phuoc",
+        "Nam Cát Tiên",
+        "Cat Tien",
+        "Bù Gia Mập",
+        "Hồ Trị An"
+      ],
+      "lat": 11.4388129,
+      "lon": 107.1117896,
+      "bbox": [
+        106.411611,
+        10.579208,
+        107.577849,
+        12.298455
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1904421
+    },
+    {
+      "id": "tay-ninh",
+      "name": "Tây Ninh",
+      "name_en": "Tay Ninh",
+      "type": "province",
+      "region": "south",
+      "aliases": [
+        "Tay Ninh",
+        "Long An",
+        "Núi Bà Đen",
+        "Nui Ba Den",
+        "Tòa Thánh Cao Đài",
+        "Hồ Dầu Tiếng",
+        "Mộc Bài"
+      ],
+      "lat": 11.0800527,
+      "lon": 106.2610531,
+      "bbox": [
+        105.500368,
+        10.394833,
+        106.747241,
+        11.782853
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1898961
+    },
+    {
+      "id": "dong-thap",
+      "name": "Đồng Tháp",
+      "name_en": "Dong Thap",
+      "type": "province",
+      "region": "south",
+      "aliases": [
+        "Dong Thap",
+        "Tiền Giang",
+        "Tien Giang",
+        "Mỹ Tho",
+        "My Tho",
+        "Cao Lãnh",
+        "Tràm Chim",
+        "Sa Đéc",
+        "Cái Bè"
+      ],
+      "lat": 10.425183,
+      "lon": 105.9271362,
+      "bbox": [
+        105.185576,
+        10.134769,
+        106.993372,
+        10.973467
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1875866
+    },
+    {
+      "id": "vinh-long",
+      "name": "Vĩnh Long",
+      "name_en": "Vinh Long",
+      "type": "province",
+      "region": "south",
+      "aliases": [
+        "Vinh Long",
+        "Bến Tre",
+        "Ben Tre",
+        "Trà Vinh",
+        "Tra Vinh",
+        "Cồn Phụng",
+        "Chùa Âng"
+      ],
+      "lat": 10.046765,
+      "lon": 106.2947443,
+      "bbox": [
+        105.681872,
+        9.080059,
+        106.993372,
+        10.340332
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1875887
+    },
+    {
+      "id": "can-tho",
+      "name": "Cần Thơ",
+      "name_en": "Can Tho",
+      "type": "municipality",
+      "region": "south",
+      "aliases": [
+        "Can Tho",
+        "Sóc Trăng",
+        "Soc Trang",
+        "Hậu Giang",
+        "Hau Giang",
+        "Cái Răng",
+        "Cai Rang",
+        "Chợ nổi",
+        "Bến Ninh Kiều",
+        "Chùa Dơi"
+      ],
+      "lat": 10.0362046,
+      "lon": 105.7872656,
+      "bbox": [
+        105.225678,
+        8.702505,
+        106.453844,
+        10.325209
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1874283
+    },
+    {
+      "id": "an-giang",
+      "name": "An Giang",
+      "name_en": "An Giang",
+      "type": "province",
+      "region": "south",
+      "aliases": [
+        "An Giang",
+        "Kiên Giang",
+        "Kien Giang",
+        "Phú Quốc",
+        "Phu Quoc",
+        "Phuquoc",
+        "Rạch Giá",
+        "Hà Tiên",
+        "Châu Đốc",
+        "Núi Cấm",
+        "Nam Du",
+        "Long Xuyên"
+      ],
+      "lat": 10.3188672,
+      "lon": 105.0432488,
+      "bbox": [
+        103.052243,
+        8.994556,
+        105.575616,
+        10.962291
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1875748
+    },
+    {
+      "id": "ca-mau",
+      "name": "Cà Mau",
+      "name_en": "Ca Mau",
+      "type": "province",
+      "region": "south",
+      "aliases": [
+        "Ca Mau",
+        "Bạc Liêu",
+        "Bac Lieu",
+        "Mũi Cà Mau",
+        "Đất Mũi",
+        "Hòn Đá Bạc",
+        "U Minh"
+      ],
+      "lat": 9.0180177,
+      "lon": 105.0869724,
+      "bbox": [
+        103.482115,
+        8.179066,
+        106.055304,
+        9.63755
+      ],
+      "geo_source": "nominatim",
+      "osm_relation_id": 1873490
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# SQLite database (local user data)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.zcode/
+
+# Web
+web/node_modules/
+web/dist/
+web/.env
+web/*.tsbuildinfo
+
+# Places dataset: include the generated catalog so a clone can use the map.
+.cache/

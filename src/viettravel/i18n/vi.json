@@ -1,0 +1,33 @@
+{
+  "app.title": "Trợ lý Du lịch Việt Nam",
+  "app.welcome": "Chào mừng đến với VietTravel! Hãy cho tôi biết bạn muốn đi đâu tại Việt Nam, tôi sẽ nghiên cứu địa điểm, kiểm tra thời tiết & tình trạng đông đúc và lập kế hoạch du lịch cho bạn. Gõ /help để xem lệnh.",
+  "app.help": "Lệnh: /plans, /plan <id>, /sessions, /lang <en|vi>, /help, /exit",
+  "app.bye": "Chúc bạn đi đường bình an! Tạm biệt.",
+  "app.you": "Bạn",
+
+  "auth.not_logged_in": "Bạn chưa đăng nhập. Chạy /login trước.",
+  "auth.login.prompt_email": "Email: ",
+  "auth.login.prompt_password": "Mật khẩu: ",
+  "auth.login.success": "Đã đăng nhập với tài khoản {email}",
+  "auth.login.failed": "Đăng nhập thất bại: {reason}",
+  "auth.logout.done": "Đã đăng xuất.",
+  "auth.me": "Đã đăng nhập: {email} (user id: {uid})",
+
+  "plans.empty": "Chưa có kế hoạch nào. Trò chuyện với trợ lý để tạo kế hoạch!",
+  "plans.header": "Kế hoạch đã lưu",
+  "plans.show.title": "Kế hoạch {plan_id}",
+
+  "guardrail.off_topic": "Xin lỗi, tôi chỉ có thể hỗ trợ lập kế hoạch du lịch Việt Nam — địa điểm, lịch trình, thời tiết, tuyến đường và các câu hỏi liên quan.",
+  "guardrail.harmful": "Tôi không thể hỗ trợ yêu cầu này.",
+
+  "status.thinking": "Đang suy nghĩ...",
+  "status.checking_weather": "Đang kiểm tra thời tiết tại {location}...",
+  "status.crawling_news": "Đang quét tin tức & sự kiện tại {location}...",
+  "status.searching_pois": "Đang tìm điểm check-in tại {location}...",
+  "status.building_plan": "Đang lập kế hoạch du lịch...",
+
+  "ask.choose_option": "Chọn một lựa chọn (số) hoặc tự nhập câu trả lời:",
+
+  "err.tool_failed": "Công cụ gặp lỗi: {tool}. Lý do: {reason}",
+  "err.llm_unavailable": "Không thể kết nối dịch vụ AI. Kiểm tra OPENAI_* trong .env."
+}
